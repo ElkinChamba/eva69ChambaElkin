@@ -1,0 +1,7 @@
+node_modules/
+TERMINADO.txt
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+frontend/dist/
+.env
